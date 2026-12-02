@@ -1,0 +1,51 @@
+{
+  "code_commit": "d917d3e1cdb524c5b09cab5d963320b7487b590c",
+  "python": "3.12.10",
+  "platform": "macOS-15.5-arm64-arm-64bit",
+  "client_date": "2026-12-02",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "commands": [
+    {
+      "command": ".venv/bin/python lab/tools/check_frozen.py",
+      "exit_code": 0,
+      "log": "frozen.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/tools/test_lab.py --smoke -q",
+      "exit_code": 0,
+      "log": "pytest-smoke.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/tools/test_lab.py lab/tests/autograder -q",
+      "exit_code": 0,
+      "log": "pytest-core.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/tools/test_lab.py lab/tests/student -q",
+      "exit_code": 0,
+      "log": "pytest-student.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/tools/test_lab.py -q",
+      "exit_code": 0,
+      "log": "pytest-all.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/src/benchmark.py",
+      "exit_code": 0,
+      "log": "benchmark.txt"
+    },
+    {
+      "command": ".venv/bin/python lab/src/benchmark.py",
+      "exit_code": 0,
+      "log": "benchmark-repeat.txt"
+    },
+    {
+      "command": ".venv/bin/python -m pip check",
+      "exit_code": 0,
+      "log": "dependencies.txt"
+    }
+  ],
+  "benchmark_repeat_byte_identical": true,
+  "benchmark_sha256": "ba6d632325d5afa6ffe11c880ea048f4c20c1ec64674bc79a268d7175fef4b8f"
+}

@@ -1,0 +1,7 @@
+Stress control: identical agent, dataset, profiles, responses; only compact threshold changes.
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+| --- | --- | --- | --- | --- | --- | --- |
+| Advanced compact=600 | 2693 | 8962 | 1.000 | 5.000 | 234 | 17 |
+| Advanced compact=1000000 | 2693 | 22720 | 1.000 | 5.000 | 234 | 0 |
+Prompt reduction: 60.55%
+Control assertions: PASS
